@@ -1,0 +1,30 @@
+{
+  "name": "room-speed-map",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "vite build && node server/index.js",
+    "dev": "concurrently -k \"node --watch server/index.js\" \"vite --host\"",
+    "build": "vite build",
+    "test": "vitest run",
+    "test:browser": "node e2e/run.mjs"
+  },
+  "dependencies": {
+    "@cloudflare/speedtest": "^1.17.0",
+    "@react-three/drei": "^10.7.9",
+    "@react-three/fiber": "^9.8.2",
+    "express": "^5.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.4.0",
+    "concurrently": "^10.1.0",
+    "playwright-core": "^1.66.1",
+    "supertest": "^7.3.2",
+    "vite": "^8.4.5",
+    "vitest": "^5.1.2"
+  }
+}
